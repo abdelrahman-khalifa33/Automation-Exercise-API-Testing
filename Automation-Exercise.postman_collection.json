@@ -1,0 +1,635 @@
+{
+  "info": {
+    "_postman_id": "60b393b2-5098-4027-b250-94b734214140",
+    "name": "AutomationExercise-AS-14Requste",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51254653",
+    "_collection_link": "https://go.postman.co/collection/51254653-60b393b2-5098-4027-b250-94b734214140?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "HomepageAPI1",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "HomePageAPI2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/productsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "HomePageAPI3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/brandsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "HomePageAPI4",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/brandsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "HomePageAPI5",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "search_product",
+              "value": "tshirt",
+              "type": "text",
+              "uuid": "30484a51-ed7f-402c-b4ee-d80b491cb1df"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "HomePageAPI6",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LoginWithValidTraditionalApi7",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "LoginWithEmptyEmailAPI8",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "password",
+              "value": "TestPassword123!",
+              "type": "text",
+              "uuid": "c9b22a76-fd72-4b8d-bff6-27ff97c95331"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "VerifyLoginAPI9",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LoginWithUNValidPasswordAPI10",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "email",
+              "value": "testuser@example.com",
+              "type": "text",
+              "uuid": "b3d088b0-30fb-4b21-86f6-44c54da859ba"
+            },
+            {
+              "key": "password",
+              "value": "InvalidPassword123!",
+              "type": "text",
+              "uuid": "2a549795-d59e-4a7c-8fad-fb61b2abd35a"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RegisterUserAccountAPI11",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "testuser",
+              "type": "text",
+              "uuid": "1adb95a6-3e26-4009-9007-02500ff09592"
+            },
+            {
+              "key": "email",
+              "value": "testuser@example.com",
+              "type": "text",
+              "uuid": "ea6188ab-a8c4-46dd-aa14-1e3286770b21"
+            },
+            {
+              "key": "password",
+              "value": "TestPassword123!",
+              "type": "text",
+              "uuid": "166ca80b-295f-4e9b-96e5-6e7c7ea1fcde"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "0eb8de4e-3ff2-4a6c-88e8-5ca8de3b5f2b"
+            },
+            {
+              "key": "birth_date",
+              "value": "11",
+              "type": "text",
+              "uuid": "9128061e-1de3-4cd3-81c2-79d5f2162580"
+            },
+            {
+              "key": "birth_month",
+              "value": "7",
+              "type": "text",
+              "uuid": "7cf2bbfb-d468-4990-9a8b-0009141c169a"
+            },
+            {
+              "key": "birth_year",
+              "value": "1996",
+              "type": "text",
+              "uuid": "4028b6b7-eab1-4e91-b36e-68cb12148e29"
+            },
+            {
+              "key": "firstname",
+              "value": "Test",
+              "type": "text",
+              "uuid": "c1ab292d-58ed-412e-b0d6-1c24d6164e7b"
+            },
+            {
+              "key": "lastname",
+              "value": "Khalida",
+              "type": "text",
+              "uuid": "400ff7a2-2c97-4be7-9740-d8e5cc206619"
+            },
+            {
+              "key": "company",
+              "value": "AMIT",
+              "type": "text",
+              "uuid": "cbb5be1d-bff8-4b48-801e-7796860ac5ca"
+            },
+            {
+              "key": "address1",
+              "value": "Test Address 1",
+              "type": "text",
+              "uuid": "2c3bcb15-7d64-4387-9880-e6b2f6111d53"
+            },
+            {
+              "key": "address2",
+              "value": "Test Address 2",
+              "type": "text",
+              "uuid": "a4184dff-90df-4e54-ba0b-dab26a159740"
+            },
+            {
+              "key": "country",
+              "value": "Egypt",
+              "type": "text",
+              "uuid": "1bd5c137-c9fe-4fb4-ab23-71a5ea4b3c74"
+            },
+            {
+              "key": "zipcode",
+              "value": "012",
+              "type": "text",
+              "uuid": "bc08cdf4-3916-45c8-a153-0c0a5a7bba1b"
+            },
+            {
+              "key": "state",
+              "value": "male",
+              "type": "text",
+              "uuid": "486e788e-deac-435f-b5e6-e4c224af0aa1"
+            },
+            {
+              "key": "city",
+              "value": "cairo",
+              "type": "text",
+              "uuid": "0966b76c-54b2-450a-b689-0876f7714831"
+            },
+            {
+              "key": "mobile_number",
+              "value": "01000000000",
+              "type": "text",
+              "uuid": "aa6c6ab4-4d01-4b77-adfc-47458fa0ff69"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteAcountAPI12",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "email",
+              "value": "testuser@example.com",
+              "type": "text",
+              "uuid": "74a6cf8e-ee34-4bc5-afe0-e1cffa52afe4"
+            },
+            {
+              "key": "password",
+              "value": "TestPassword123!",
+              "type": "text",
+              "uuid": "37173e71-9a95-4b7b-82bc-8f01e88c1b02"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/deleteAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deleteAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UpdateUserAccountAPI13",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Test",
+              "type": "text",
+              "uuid": "fedfdd93-21e0-45a5-8ad5-205f91901cc8"
+            },
+            {
+              "key": "email",
+              "value": "updateduser@example.com",
+              "type": "text",
+              "uuid": "de6e2436-21c8-4ba9-9cae-b94d82d6cf47"
+            },
+            {
+              "key": "password",
+              "value": "TestPassword123!",
+              "type": "text",
+              "uuid": "fe45e0f2-443e-4a5e-a84e-f6e392761a53"
+            },
+            {
+              "key": "title ",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "3a28f7ed-05fc-4a4a-84a1-a7be9b90462e"
+            },
+            {
+              "key": "birth_date",
+              "value": "13",
+              "type": "text",
+              "uuid": "77eb9de7-6ca9-46ee-9c86-bc7f8f347ba3"
+            },
+            {
+              "key": "birth_month",
+              "value": "7",
+              "type": "text",
+              "uuid": "d4ebc129-7968-483a-b652-dfe6019389bf"
+            },
+            {
+              "key": "birth_year",
+              "value": "1996",
+              "type": "text",
+              "uuid": "8c2d1009-cd0b-4331-8d00-752a3644e462"
+            },
+            {
+              "key": "firstname",
+              "value": "Test",
+              "type": "text",
+              "uuid": "d0630f90-e24a-466e-a231-8ce4c06e62d9"
+            },
+            {
+              "key": "lastname",
+              "value": "User",
+              "type": "text",
+              "uuid": "3514927f-9646-4afc-a0da-1b3fd3c9feb6"
+            },
+            {
+              "key": "company",
+              "value": "AMIT",
+              "type": "text",
+              "uuid": "fa6b417a-7832-421b-82a1-841aa0a94872"
+            },
+            {
+              "key": "address1",
+              "value": "Test Address 1",
+              "type": "text",
+              "uuid": "651790e7-68e2-43d2-8100-07222ad3a5f0"
+            },
+            {
+              "key": "address2",
+              "value": "Test Address 2",
+              "type": "text",
+              "uuid": "1cd3049f-ce2e-46b6-8eb8-c35f45627aa6"
+            },
+            {
+              "key": "country",
+              "value": "Egypt",
+              "type": "text",
+              "uuid": "390f1249-8cb8-4cd3-ad82-eabe44f2c7eb"
+            },
+            {
+              "key": "zipcode",
+              "value": "012",
+              "type": "text",
+              "uuid": "ee5f2828-a3f0-4207-8ab9-b5fc6e7eacd1"
+            },
+            {
+              "key": "state",
+              "value": "male",
+              "type": "text",
+              "uuid": "f1e60e6f-283e-4ecd-9ba4-f464393d69c1"
+            },
+            {
+              "key": "city",
+              "value": "cairo",
+              "type": "text",
+              "uuid": "18e33804-1675-4981-8368-e83f6d4e93f1"
+            },
+            {
+              "key": "mobile_number",
+              "value": "",
+              "type": "text",
+              "uuid": "19fef05f-d5d5-49ce-be8b-af0f64358638"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/updateAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "updateAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CheckUserAccountByEmailAPI14",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/getUserDetailByEmail?email=updateduser@example.com",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "getUserDetailByEmail"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "updateduser@example.com",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC1CheckAllProductsList",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"check all products list is not empty\", function() { \r",
+              "\r",
+              "    pm.expect(pm.response.all.products) .not.to.pe.empty;\r",
+              "\r",
+              "}); \r",
+              "\r",
+              "pm.test(\"check all products list is not empty\", function () {\r",
+              "    const responseData = pm.response.json();\r",
+              "    pm.expect(responseData.products).to.exist.and.not.to.be.empty;\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/productsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC2CheckTheEmailDetail",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"check the email detail is updated\", function () {",
+              "    var jsonData = pm.response.json();",
+              "    pm.expect(jsonData.responseCode).to.eql(200);",
+              "    pm.expect(jsonData.user.email).to.eql(\"testuser@example.com\");",
+              "});",
+              "",
+              "pm.test(\"check the email detail is updated\", function () {",
+              "",
+              "    pm.expect(pm.response.json().user.email).to.eql(\"testuser@example.com\");",
+              "",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/getUserDetailByEmail?email=testuser@example.com",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "getUserDetailByEmail"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "testuser@example.com"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
